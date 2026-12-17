@@ -77,6 +77,7 @@ A mini-project website included in my web development learning journey.
 ## 🤝 Connect With Me
 
 - **GitHub:** [@dhanashriii-05](https://github.com/dhanashriii-05)
+- **LinkedIn:** [Dhanashri Gawande](https://www.linkedin.com/in/dhanashri-gawande-a64736456/)
 - **Portfolio:** Coming Soon!
 
 ---
